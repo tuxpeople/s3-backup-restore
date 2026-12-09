@@ -7,10 +7,48 @@
   "packageRules": [
     {
       "description": "Updates that change the image are released: release-please only releases visible changelog types, and `deps` is one (chore is hidden). GitHub Actions stay chore(deps) without a release.",
-      "matchManagers": ["gomod", "dockerfile"],
+      "matchManagers": [
+        "gomod",
+        "dockerfile"
+      ],
       "semanticCommitType": "deps",
       "semanticCommitScope": null
+    },
+    {
+      "description": "Keep the Go directive up to date for this application",
+      "matchManagers": [
+        "gomod"
+      ],
+      "matchDepNames": [
+        "go"
+      ],
+      "matchDepTypes": [
+        "golang"
+      ],
+      "rangeStrategy": "bump"
+    },
+    {
+      "description": "Group Go version updates in go.mod and the Docker build image",
+      "matchManagers": [
+        "gomod",
+        "dockerfile"
+      ],
+      "matchDepNames": [
+        "go",
+        "golang"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor",
+        "patch"
+      ],
+      "groupName": "Go toolchain",
+      "groupSlug": "go-toolchain",
+      "separateMinorPatch": false,
+      "minimumGroupSize": 2
     }
   ],
-  "postUpdateOptions": ["gomodTidy"]
+  "postUpdateOptions": [
+    "gomodTidy"
+  ]
 }
