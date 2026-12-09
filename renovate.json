@@ -28,6 +28,18 @@
       "rangeStrategy": "bump"
     },
     {
+      "description": "Do not split Go minor and patch updates",
+      "matchManagers": [
+        "gomod",
+        "dockerfile"
+      ],
+      "matchDepNames": [
+        "go",
+        "golang"
+      ],
+      "separateMinorPatch": false
+    },
+    {
       "description": "Group Go version updates in go.mod and the Docker build image",
       "matchManagers": [
         "gomod",
@@ -44,7 +56,6 @@
       ],
       "groupName": "Go toolchain",
       "groupSlug": "go-toolchain",
-      "separateMinorPatch": false,
       "minimumGroupSize": 2
     }
   ],
