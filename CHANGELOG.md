@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.0.3](https://github.com/tuxpeople/s3-backup-restore/compare/v1.0.2...v1.0.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* split Go toolchain Renovate lookup and grouping rules ([af634d5](https://github.com/tuxpeople/s3-backup-restore/commit/af634d5765eb5e0be74adc198314aa9b5c2e459c))
+
+
+### Dependencies
+
+* synchronize Go toolchain updates and verify CI consistency ([4c352d5](https://github.com/tuxpeople/s3-backup-restore/commit/4c352d58b1d34e380d5ab6e54a6eca71397c3396))
+* update aws-sdk-go-v2 monorepo ([#22](https://github.com/tuxpeople/s3-backup-restore/issues/22)) ([aefc030](https://github.com/tuxpeople/s3-backup-restore/commit/aefc0304887cceb688e7b0fa8cf7d1540257fd94))
+* update image gcr.io/distroless/static-debian13 to 8ce6dd8 ([06c1704](https://github.com/tuxpeople/s3-backup-restore/commit/06c170475e9d255719dae39e1dabf246409ca762))
+* update module github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager ( v0.5.15 → v0.6.4 ) ([3f0a144](https://github.com/tuxpeople/s3-backup-restore/commit/3f0a1446d789d4a84196fbc5eeb4216e06514948))
+* update module github.com/aws/aws-sdk-go-v2/service/s3 ( v1.117.0 → v1.117.2 ) ([f58f0c2](https://github.com/tuxpeople/s3-backup-restore/commit/f58f0c2b84e4424be6c863f8465a99a39cd20146))
+
 ## [1.0.2](https://github.com/tuxpeople/s3-backup-restore/compare/v1.0.1...v1.0.2) (2026-11-16)
 
 
