@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.4](https://github.com/tuxpeople/s3-backup-restore/compare/v1.0.3...v1.0.4) (2026-12-11)
+
+
+### Dependencies
+
+* update aws-sdk-go-v2 monorepo ([#33](https://github.com/tuxpeople/s3-backup-restore/issues/33)) ([d7c9ad0](https://github.com/tuxpeople/s3-backup-restore/commit/d7c9ad04fe801d4b627a43334ed1eebb01341948))
+* update aws-sdk-go-v2 monorepo ([#36](https://github.com/tuxpeople/s3-backup-restore/issues/36)) ([f3c98cb](https://github.com/tuxpeople/s3-backup-restore/commit/f3c98cbb786517501112284072b53d601ebd4ab0))
+* update image golang to 0927a69 ([#38](https://github.com/tuxpeople/s3-backup-restore/issues/38)) ([ccf1f25](https://github.com/tuxpeople/s3-backup-restore/commit/ccf1f254514dcbb038150b9b05d48bf121fc33d8))
+
 ## [1.0.3](https://github.com/tuxpeople/s3-backup-restore/compare/v1.0.2...v1.0.3) (2026-12-09)
 
 
